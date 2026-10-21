@@ -36,7 +36,7 @@ export function ServicesTeaser() {
             const photo = photos[service.id];
             return (
               <article key={service.id} data-reveal data-reveal-delay={index * 60}>
-                <Link href={`/servicos#servico-${service.id}`} className="service-card-image">
+                <Link href={`/servicos/${service.id}`} className="service-card-image">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={`/images/portfolio/servicos/${photo.id}-640.webp`}
@@ -48,7 +48,7 @@ export function ServicesTeaser() {
                 </Link>
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
-                <Link className="text-link" href={`/servicos#servico-${service.id}`}>
+                <Link className="text-link" href={`/servicos/${service.id}`}>
                   Saiba mais <span aria-hidden="true">↗</span>
                 </Link>
               </article>

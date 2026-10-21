@@ -23,6 +23,7 @@
 .story-main {
   display: block;
   width: 82%;
+  height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   box-shadow: 0 24px 48px rgb(23 40 62 / 24%);
@@ -32,6 +33,7 @@
   right: 0;
   bottom: 0;
   width: 44%;
+  height: auto;
   aspect-ratio: 1;
   object-fit: cover;
   border: 8px solid var(--white);

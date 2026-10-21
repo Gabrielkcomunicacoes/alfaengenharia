@@ -27,9 +27,9 @@ export const content = {
       label: "Serviços",
       href: "/servicos",
       children: [
-        { label: "Manutenção predial", href: "/servicos#servico-predial" },
-        { label: "Sistemas de combate a incêndio", href: "/servicos#servico-incendio" },
-        { label: "Instalações elétricas", href: "/servicos#servico-eletrica" },
+        { label: "Manutenção predial", href: "/servicos/predial" },
+        { label: "Sistemas de combate a incêndio", href: "/servicos/incendio" },
+        { label: "Instalações elétricas", href: "/servicos/eletrica" },
         { label: "Todos os serviços", href: "/servicos" },
       ],
     },

@@ -69,7 +69,7 @@ export function Portfolio() {
                 href={
                   project.service === "complementares"
                     ? "/servicos#servicos-complementares"
-                    : `/servicos#servico-${project.service}`
+                    : `/servicos/${project.service}`
                 }
               >
                 {project.link} <span aria-hidden="true">↗</span>

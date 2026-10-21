@@ -13,7 +13,15 @@ export type WorkPhoto = {
   caption: string;
 };
 
-export function WorkGallery({ photos }: { photos: readonly WorkPhoto[] }) {
+export function WorkGallery({
+  photos,
+  title = "A Alfa em campo.",
+  intro = "Instalações, manutenção mecânica, sistemas de combate a incêndio e trabalhos em fachadas. Selecione uma foto para ver os detalhes.",
+}: {
+  photos: readonly WorkPhoto[];
+  title?: string;
+  intro?: string;
+}) {
   if (photos.length === 0) return null;
 
   return (
@@ -21,12 +29,9 @@ export function WorkGallery({ photos }: { photos: readonly WorkPhoto[] }) {
       <div className="work-gallery-heading" data-reveal>
         <div>
           <p className="eyebrow">Registros dos serviços</p>
-          <h3 id="work-gallery-title">A Alfa em campo.</h3>
+          <h3 id="work-gallery-title">{title}</h3>
         </div>
-        <p>
-          Instalações, manutenção mecânica, sistemas de combate a incêndio e
-          trabalhos em fachadas. Selecione uma foto para ver os detalhes.
-        </p>
+        <p>{intro}</p>
       </div>
       <div className="work-gallery-photos">
         {photos.map((photo) => (

@@ -11,7 +11,7 @@ const mosaic = [
   { id: "inspecao-casa-de-bombas", width: 900, height: 1600, alt: "Profissional operando o painel de uma bomba de incêndio.", className: "" },
   { id: "soldagem-tubulacoes", width: 960, height: 1280, alt: "Profissional executando soldagem em tubulação.", className: "" },
   { id: "infraestrutura-predial", width: 900, height: 1600, alt: "Obra com dutos e tubulações aparentes no teto.", className: "tall" },
-  { id: "teste-motor-bomba", width: 900, height: 1600, alt: "Profissionais fazendo medição elétrica em um motor.", className: "" },
+  { id: "teste-motor-bomba", width: 900, height: 1600, alt: "Profissionais medindo ruído, temperatura e vibração em um motor elétrico.", className: "" },
   { id: "montagem-tubulacoes", width: 960, height: 1280, alt: "Montagem e soldagem de tubulação junto ao equipamento.", className: "" },
 ] as const;
 

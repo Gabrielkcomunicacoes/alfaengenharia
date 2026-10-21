@@ -82,13 +82,22 @@
 .svc-list {
   display: flex;
   flex-direction: column;
-  gap: 110px;
+  gap: 0;
 }
 .svc-row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   gap: 72px;
   align-items: center;
+  padding-block: 88px;
+  border-top: 1px solid var(--line);
+}
+.svc-row:first-child {
+  border-top: 0;
+  padding-top: 24px;
+}
+.svc-row:nth-child(even) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
 }
 .svc-row:nth-child(even) .svc-photos {
   order: 2;
@@ -99,27 +108,26 @@
 }
 .svc-photo-main {
   display: block;
-  width: 84%;
-  aspect-ratio: 4 / 5;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 4.6;
   object-fit: cover;
   box-shadow: 0 22px 44px rgb(23 40 62 / 22%);
 }
 .svc-photo-side {
   position: absolute;
-  right: 0;
+  right: 20px;
   bottom: 0;
-  width: 46%;
+  width: 38%;
+  height: auto;
   aspect-ratio: 1;
   object-fit: cover;
   border: 8px solid var(--white);
   box-shadow: 0 16px 32px rgb(23 40 62 / 24%);
 }
-.svc-row:nth-child(even) .svc-photo-main {
-  margin-left: auto;
-}
 .svc-row:nth-child(even) .svc-photo-side {
   right: auto;
-  left: 0;
+  left: 20px;
 }
 .svc-copy {
   display: flex;
@@ -183,6 +191,7 @@
 .other-card img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   object-position: center 40%;
@@ -239,14 +248,14 @@
   .other-cards {
     grid-template-columns: 1fr;
   }
-  .svc-row {
+  .svc-row,
+  .svc-row:nth-child(even) {
+    grid-template-columns: 1fr;
     gap: 36px;
+    padding-block: 56px;
   }
   .svc-row:nth-child(even) .svc-photos {
     order: 0;
-  }
-  .svc-list {
-    gap: 80px;
   }
   .other-services-page {
     margin-top: 90px;

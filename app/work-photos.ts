@@ -63,8 +63,8 @@ const records = [
     width: 1200,
     height: 1600,
     category: "Fachadas",
-    caption: "Acesso à fachada com plataforma elevatória.",
-    alt: "Plataforma elevatória azul posicionada junto à fachada branca de um galpão, com um profissional no cesto.",
+    caption: "Limpeza de fachada com acesso por plataforma elevatória.",
+    alt: "Plataforma elevatória azul junto à fachada de um galpão, com um profissional no cesto lavando a parede; a parte já limpa aparece mais clara.",
   },
   {
     id: "verificacao-tanque-diesel",
@@ -81,8 +81,8 @@ const records = [
     width: 900,
     height: 1600,
     category: "Sistemas de combate a incêndio",
-    caption: "Inspeção da casa de bombas de incêndio.",
-    alt: "Profissional operando o painel de controle de uma bomba de incêndio, com tubulações vermelhas e registros ao fundo.",
+    caption: "Teste de funcionamento semanal no motor a diesel da casa de bombas.",
+    alt: "Profissional operando o painel de controle do motor a diesel de uma bomba de incêndio, com tubulações vermelhas e registros ao fundo.",
   },
   {
     id: "manutencao-motor-diesel",
@@ -117,8 +117,8 @@ const records = [
     width: 900,
     height: 1600,
     category: "Sistemas de combate a incêndio",
-    caption: "Teste elétrico no motor da bomba de incêndio.",
-    alt: "Dois profissionais com capacete realizando medição elétrica no motor de uma bomba de incêndio.",
+    caption: "Teste de funcionamento semanal em motor elétrico: ruído, temperatura e vibração.",
+    alt: "Dois profissionais com capacete medindo ruído, temperatura e vibração no motor elétrico de uma bomba de incêndio.",
   },
   {
     id: "conferencia-projeto-incendio",
@@ -126,8 +126,8 @@ const records = [
     width: 900,
     height: 1600,
     category: "Sistemas de combate a incêndio",
-    caption: "Conferência do projeto junto ao painel de alarme.",
-    alt: "Profissional com capacete conferindo uma planta de projeto ao lado do painel da central de alarme e do abrigo de mangueiras.",
+    caption: "Teste nos detectores de fumaça, com o projeto em mãos para conferir a localização dos dispositivos.",
+    alt: "Encarregado da Alfa com capacete conferindo a planta do projeto ao lado do painel da central de alarme e do abrigo de mangueiras, durante teste nos detectores de fumaça.",
   },
   {
     id: "servicos-fachada",

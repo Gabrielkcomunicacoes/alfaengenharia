@@ -1,0 +1,211 @@
+/* Páginas individuais de serviço (/servicos/[slug]). */
+.sd-intro {
+  padding-block: 72px 24px;
+}
+.sd-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 460px;
+  gap: 64px;
+  align-items: start;
+}
+.sd-intro-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  font-size: 20px;
+  line-height: 1.65;
+}
+.sd-crumbs {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.sd-crumbs a {
+  color: var(--accent);
+}
+.sd-hero-photo {
+  margin: 0;
+}
+.sd-hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 640px;
+  object-fit: cover;
+}
+.sd-hero-photo figcaption {
+  margin-top: 10px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.sd-activities .title-block {
+  margin-bottom: 40px;
+}
+.sd-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.sd-cards li {
+  padding: 28px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+}
+.sd-index {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--heading);
+  font-size: 28px;
+  color: var(--accent);
+}
+.sd-cards h3 {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+.sd-cards p {
+  margin: 0;
+  color: var(--muted);
+}
+.sd-gallery-wrap {
+  padding-bottom: 72px;
+}
+.sd-gallery-wrap .work-gallery {
+  margin-top: 0;
+  border-top: 0;
+  padding-top: 72px;
+}
+.sd-portfolio-link {
+  margin: 8px 0 0;
+}
+.sd-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 64px;
+}
+.sd-split h2 {
+  margin-bottom: 14px;
+  font-size: clamp(38px, 3.6vw, 52px);
+}
+.sd-list,
+.sd-steps {
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 18px;
+}
+.sd-list li {
+  position: relative;
+  padding-left: 24px;
+}
+.sd-list li:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+}
+.sd-steps {
+  counter-reset: step;
+}
+.sd-steps li {
+  counter-increment: step;
+  padding-left: 56px;
+  position: relative;
+}
+.sd-steps li:before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: var(--accent);
+  color: var(--white);
+  font-family: var(--heading);
+  font-size: 22px;
+}
+.sd-steps h3 {
+  margin-bottom: 4px;
+  font-size: 26px;
+}
+.sd-steps p {
+  margin: 0;
+  color: var(--muted);
+}
+.sd-faq {
+  padding-block: 88px;
+}
+.sd-faq-inner {
+  max-width: 900px;
+}
+.sd-faq h2 {
+  margin-bottom: 32px;
+  font-size: clamp(38px, 3.6vw, 52px);
+}
+.sd-cta {
+  padding-block: 88px;
+}
+.sd-cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 48px;
+  color: var(--white);
+  background: linear-gradient(135deg, #3c0a10, var(--accent));
+}
+.sd-cta-box h2 {
+  margin-bottom: 8px;
+  font-size: clamp(36px, 3.4vw, 48px);
+}
+.sd-cta-box p {
+  margin: 0;
+  max-width: 640px;
+  color: #f6dfe1;
+}
+.sd-others {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  margin-top: 32px;
+}
+.sd-others a {
+  color: var(--accent);
+  font-weight: 600;
+}
+.sd-others a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 899px) {
+  .sd-intro {
+    padding-block: 48px 16px;
+  }
+  .sd-intro-grid,
+  .sd-split {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .sd-cards {
+    grid-template-columns: 1fr;
+  }
+  .sd-intro-copy {
+    font-size: 18px;
+  }
+  .sd-cta-box {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 24px;
+  }
+}

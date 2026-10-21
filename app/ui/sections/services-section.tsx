@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element -- Fotografias locais otimizadas, com dimensões explícitas. */
+import Link from "next/link";
 import { content, services, whatsappUrl } from "../../site-content";
 
 type Media = { id: string; width: number; height: number; alt: string };
@@ -10,7 +11,7 @@ const serviceMedia: Record<string, [Media, Media]> = {
       id: "manutencao-fachada",
       width: 1200,
       height: 1600,
-      alt: "Plataforma elevatória junto à fachada de um galpão, com profissional no cesto.",
+      alt: "Limpeza de fachada de galpão com plataforma elevatória.",
     },
     {
       id: "infraestrutura-predial",
@@ -24,7 +25,7 @@ const serviceMedia: Record<string, [Media, Media]> = {
       id: "inspecao-casa-de-bombas",
       width: 900,
       height: 1600,
-      alt: "Profissional operando o painel de uma bomba de incêndio.",
+      alt: "Profissional em teste de funcionamento do motor a diesel da casa de bombas.",
     },
     {
       id: "equipe-manutencao-bombas",
@@ -38,7 +39,7 @@ const serviceMedia: Record<string, [Media, Media]> = {
       id: "teste-motor-bomba",
       width: 900,
       height: 1600,
-      alt: "Profissionais fazendo medição elétrica em um motor.",
+      alt: "Profissionais medindo ruído, temperatura e vibração em um motor elétrico.",
     },
     {
       id: "registro-inspecao-bombas",
@@ -145,6 +146,9 @@ export function ServicesSection() {
                   {service.cta}
                   <span aria-hidden="true">↗</span>
                 </a>
+                <Link className="text-link svc-more" href={`/servicos/${service.id}`}>
+                  Ver detalhes e fotos <span aria-hidden="true">→</span>
+                </Link>
               </div>
             </article>
           );
