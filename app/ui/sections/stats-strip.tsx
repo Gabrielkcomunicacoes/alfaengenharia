@@ -6,7 +6,7 @@ export function StatsStrip() {
   const stats = [
     { value: years, label: "Anos de atuação" },
     { value: 4, label: "Áreas de engenharia" },
-    { value: 2, label: "Engenheiros responsáveis" },
+    { value: 6, label: "Engenheiros responsáveis" },
   ];
 
   return (
