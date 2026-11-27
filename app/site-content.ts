@@ -170,7 +170,7 @@ export const content = {
       {
         title: "Engenheiros responsáveis",
         description:
-          "Dois engenheiros civis na equipe, com registro no CREA/AM, acompanhando as obras.",
+          "Seis engenheiros civis, mecânicos e elétricos na equipe, com registro no CREA/AM, acompanhando as obras.",
       },
       {
         title: "Segurança do trabalho",
@@ -205,7 +205,7 @@ export const content = {
       {
         title: "Segurança e Confiabilidade",
         description:
-          "Engenheiros com registro no CREA/AM, incluindo especialista em Segurança do Trabalho e em Segurança Contra Incêndio e Pânico.",
+          "Seis engenheiros civis, mecânicos e elétricos com registro no CREA/AM, incluindo especialista em Segurança do Trabalho e em Segurança Contra Incêndio e Pânico.",
       },
     ],
   },
