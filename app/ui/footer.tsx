@@ -56,6 +56,10 @@ export function Footer() {
             <span>
               CNPJ {company.cnpj} · Registro da empresa: {company.companyCrea}
             </span>
+            <br />
+            <a href="https://gs-portifolio.vercel.app/" target="_blank" rel="noopener noreferrer">
+              Desenvolvido por <strong>GS</strong>
+            </a>
           </p>
           <a className="back-top" href="#conteudo">
             Voltar ao início <span aria-hidden="true">↑</span>
